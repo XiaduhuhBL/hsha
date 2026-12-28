@@ -27,4 +27,5 @@ while wait(1.6) do
 	bitch4.Text = "垃圾桃花源晚会那么多人就搞垃圾豆包AI代码还100%无工具箱让你们全家写个lua打印连打印都不知道怎么写😂"
 	wait(2.0)
 	bitch4:Destroy()
+		
 end
