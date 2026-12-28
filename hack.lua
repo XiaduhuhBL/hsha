@@ -1,4 +1,4 @@
-while wait(1.6) do
+while wait(1.5) do
 	local bitch = Instance.new("Message", workspace)
 	bitch.Text = "我直接拿武士刀跳杀割喉咙斩首内华达唐逼烂蛆全家😂😂😂"
 	wait(2.0)
@@ -23,7 +23,7 @@ while wait(1.6) do
 	bitch3:Destroy()
     wait(1.5)
 	
-	local bitch4 = Instance.new("Message", workspac
+	local bitch4 = Instance.new("Message", workspace)
 	bitch4.Text = "垃圾桃花源晚会那么多人就搞垃圾豆包AI代码还100%无工具箱让你们全家写个lua打印连打印都不知道怎么写😂"
 	wait(2.0)
 	bitch4:Destroy()
